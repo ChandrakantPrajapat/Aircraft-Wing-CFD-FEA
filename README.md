@@ -43,7 +43,7 @@ See [aircraft configuration](01_Requirements/Aircraft_Configuration_v1.md) and [
 | CAD geometry | CATIA V5 GSD / VBA point and spline workflow; STEP exchange | `04_CAD` | Geometry artifacts and workflow documentation present |
 | Spanwise loads | Elliptical lift assumption; numerical integration | `03_MATLAB/Scripts/02_Aerodynamics`, `03_MATLAB/Scripts/03_Loads` | Preliminary analytical model |
 | Preliminary structures | Beam idealisation, root bending, cap-area and web estimates | `03_MATLAB/Scripts/03_Loads`, `03_MATLAB/Scripts/04_Structures` | Preliminary only; assumptions require review |
-| CFD | External aerodynamic flow, mesh independence, turbulence-model assessment, coefficient extraction | `05_CFD` | Methodology documented; no validated solver results claimed |
+| CFD | External aerodynamic flow, mesh independence, turbulence-model assessment, coefficient extraction | `05_CFD`; historical Workbench project/journal evidence from July 2026 | Initial geometry import and setup activity evidenced; no validated solver results claimed |
 | FEA | Wing structural model, constraints, load transfer, stress/displacement and mesh convergence | `06_FEA` | Planned; solver evidence not yet documented |
 
 ## Repository map
@@ -87,7 +87,7 @@ The currently committed MATLAB output reports a wing area of approximately 17.73
 - Analytical calculations are preliminary and depend on simplified assumptions.
 - Elliptical lift distribution is an idealisation; it is not a substitute for a viscous 3D CFD solution.
 - Preliminary spar sizing is not a detailed airframe structural substantiation.
-- No verified ANSYS Fluent or ANSYS Mechanical solver results are claimed in this revision.
+- Historical ANSYS Workbench 2025 R2 project and Fluent setup journal evidence exists in a July 2026 commit, but the current main branch does not retain that project folder and the historical snapshot does not establish a converged solver result. No verified ANSYS Fluent or ANSYS Mechanical solver results are claimed in this revision.
 - Before presenting CFD/FEA results, record geometry version, mesh statistics, boundary conditions, solver models, convergence history, force balance, material properties, constraints, load mapping and mesh-convergence evidence.
 - Check units, coordinate conventions, trailing-edge closure, load-factor conventions and consistency between CAD and analysis geometry.
 
