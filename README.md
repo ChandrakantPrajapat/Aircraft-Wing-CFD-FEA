@@ -80,7 +80,7 @@ The current scripts contain some hard-coded parameters and assumptions. A config
 
 ## Preliminary result snapshot
 
-The currently committed MATLAB output reports a wing area of approximately 17.73 m², a span of 12.63 m, a root bending moment of approximately 397 kN·m and a preliminary spar-cap area estimate of 82.8 cm². These figures are repository outputs, not independently certified or validated. Load-factor definitions, load distribution, material allowables, section idealisation, stall-speed atmosphere and sizing assumptions must be reconciled before treating these as final design values.
+The currently committed MATLAB output reports a wing area of approximately 17.73 m², a span of 12.63 m, a root bending moment of approximately 397 kN·m and a preliminary spar-cap area estimate of 82.8 cm². These figures are repository outputs, not independently certified or validated. Load-factor definitions, load distribution, material allowables, section idealisation and sizing assumptions must be reconciled before treating these as final design values. The preliminary stall-speed helper uses sea-level density, consistent with a landing-stall estimate; the operating condition should be stated explicitly.
 
 ## Verification and limitations
 
